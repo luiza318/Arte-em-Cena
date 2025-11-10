@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/tango.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="icon" href="../imagens/logo.png" type="image/png"/>
+    <title>Curso de Tango</title>
+</head>
+
+<body>
+    <header>
+      <div class="container-menu">
+        
+        <ul class="menu-esquerdo" style="list-style-type: none;">
+          <li>
+            <a href="javascript:window.history.back()">
+              <i class="bi bi-arrow-left" id="seta"></i>
+            </a>
+          </li>
+          <li><a href="javascript:window.history.back()"><h1>Arte em Cena</h1></a></li>
+        </ul>
+        
+            <ul class="menu-direito" style="list-style-type: none;">
+              <li> <i id="iicone" class="bi bi-person-circle fs-1 px-3"></i></li>
+            </ul>
+          
+      </div> 
+  </header>
+
+  <section>
+    <div class="d-flex px-2 ">
+      <div id="ibloco" class="bloco"> 
+        <a href="login.html"><h6>Fazer login</h6></a>
+        <a href="cadastro.html"><h6>Fazer cadastro</h6></a>
+      </div>
+    </div>
+  </section>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const icone = document.getElementById("iicone");
+    const bloco = document.querySelector("#ibloco");
+
+icone.addEventListener("click", function () {
+  // Alterna a visibilidade
+  if (bloco.style.display === "none" || bloco.style.display === "") {
+    bloco.style.display = "flex";
+  } else {
+    bloco.style.display = "none";
+
+  }
+});
+});
+  </script>
+
+    <main>
+
+      <div >
+        <h1 class="story-script-regular">Curso de Tango</h1>
+        <p class="texto-madri"> O Curso de Tango é a oportunidade perfeita para quem sempre sonhou em aprender a dançar tango. Com uma metodologia simples e prática, você vai dominar passos, ritmos e técnicas essenciais de forma divertida e envolvente. Mais do que aulas, o curso é uma experiência que desperta sua paixão pela dança e ajuda você a transformar o tango em seu companheiro de expressão e criatividade.</p>
+      </div>
+
+
+        <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img class="img-carrossel" src="../imagens/tango4.png" class="d-block w-100 banner" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img class="img-carrossel" src="../imagens/tango2.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img class="img-carrossel" src="../imagens/tango5.png" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+    </main>
+      
+    <div class="container curso-section">
+      <div class="row">
+        <div class="col-md-6 divider">
+          <h3 class="titulo-publico" style="font-weight: bold;" >O que você vai aprender?</h3>
+          <ul class="texto-tango">
+            <li>Postura, abraço e conexão.</li>
+            <li>Passos básicos e combinações.</li>
+            <li>Musicalidade e interpretação.</li>
+            <li>Giros, sacadas e improvisação.</li>
+            <li>Estilo e expressão pessoal na dança.</li>
+          </ul>
+        </div>
+  
+        <div class="col-md-6">
+          <h3 class="titulo-publico"  style="font-weight: bold;">Para quem é este curso?</h3>
+          <ul class="texto-tango">
+            <li>Crianças, adolescentes e adultos</li>
+            <li>Iniciantes que nunca dançaram tango.</li>
+            <li>Pessoas que já têm alguma experiência e aperfeiçoar sua técnica.</li>
+            <li>OBS:Não é necessário ter parceiro(a), você pode vir sozinho(a).</li>
+          </ul>
+        </div>
+      </div>
+
+
+  
+      <!-- Seção das imagens -->
+      <div class="row mt-5 text-center imagens">
+        <div class="col-md-3 col-6 mb-3">
+          <img src="../imagens/imagem-tango1.png" alt="casal  1" class="img-fluid">
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <img src="../imagens/imagem-tango2.png" alt="casal 2" class="img-fluid">
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <img src="../imagens/imagem-tango3.png" alt="casal 3" class="img-fluid">
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <img src="../imagens/imagem-tango4.png" alt="casal 4" class="img-fluid">
+        </div>
+      </div>
+    </div>
+
+    <div class="botao1">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdoDXQpRArMgjokkVNm05jhU2ZYThXOPK_VnOYdjZ_l63l1Cw/viewform?usp=sharing&ouid=101749152849347227901" target="_blank">
+        <button>Fazer matrícula</button>
+      </a>
+    </div>
+
+    <footer>
+      <div class="container-fluid conteiner-final">
+        <div class="row">
+          <div class="col-lg-6 col-md-6 col-sm-12 info-esquerda">
+            <img src="../imagens/logo.png" alt="logo">
+            <h1>Arte em Cena</h1>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-12 info-direita">
+            <p>Contato: (11) 91234-5678</p>
+            <p>E-mail: Arte_em_cena@gmail.com</p>
+            <p>Endereço: Rua das Cordas, 123 – Bairro Harmonia, São Paulo – SP, 01234-567</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container-fluid final">
+        <div class="row">
+          <div class="col">
+            &copy; 2025-Arte em Cena. Todos os Direitos Reservados
+          </div>
+        </div>
+      </div>
+    </footer>
+      
+
+    
+    <script src="js/bootstrap.min.js"></script>  
+</body>
+</html>

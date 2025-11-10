@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arte em Cena</title>
+    <link rel="icon" href="../imagens/logo.png" type="image/png"/>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container-menu">
+            
+              <ul class="menu-esquerdo" style="list-style-type: none;">
+                  <img class="logo" src="../imagens/logo.png" alt="imagem da logo">
+                  <li><a href="inicio.html"><h1>Arte em Cena</h1></a></li>
+              </ul>
+              <ul class="menu-direito" style="list-style-type: none;">
+                <li> <i id="iicone" class="bi bi-person-circle fs-1 px-3"></i></li>
+              </ul>
+            
+        </div> 
+    </header>
+
+     <section>
+        <div class="d-flex px-2 ">
+          <div id="ibloco" class="bloco"> 
+            <a href="login.html"><h6>Fazer login</h6></a>
+            <a href="cadastro.html"><h6>Fazer cadastro</h6></a>
+          </div>
+        </div>
+      </section>
+      <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const icone = document.getElementById("iicone");
+        const bloco = document.querySelector("#ibloco");
+  
+    icone.addEventListener("click", function () {
+      // Alterna a visibilidade
+      if (bloco.style.display === "none" || bloco.style.display === "") {
+        bloco.style.display = "flex";
+      } else {
+        bloco.style.display = "none";
+
+      }
+    });
+  });
+      </script>
+
+      <main>
+        <div class="container-m">
+          <div class="row">
+            <div class="col">
+              <div class="background-section">
+                <video autoplay muted loop src="../video.sa/video-completo.mp4"></video>
+                <div class="Hs">
+                <h1>Arte em Cena</h1>
+                <h2>aprenda a sentir o som e dançar a melodia</h2>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container-sn pt-5">
+          <div class="row">
+            <div class="col">
+              <h1 style="text-align: center;">Sobre nós:</h1>
+            </div>
+          </div>
+        </div>
+        <div class="container-sn px-5">
+          <div class="row">
+            <div class="col-lg-8 col-md-6 col-sm-12">
+              <p><br>Arte em Cena foi criada em 2006 pela Evillyn Rosa com o propósito de unir pessoas apaixonadas por música e dança. Nosso objetivo é oferecer um ambiente acolhedor para quem deseja aprender, criar e se inserir no mundo da arte.</br>
+
+                <br>Contamos com professores especializados, que utilizam métodos adaptados para ajudar cada aluno a desenvolver seu potencial. Valorizamos a diversidade, a criatividade e o respeito, acreditando que a arte é para todos.</br>
+                <br>Venha fazer parte da nossa história e descobrir como a arte pode transformar seu mundo!</br></p>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12 d-flex justify-content-center">
+              <img src="../imagens/sobre-nos.png" class="img-fluid" style="max-width: 80%;">
+            </div>            
+
+        <div class="container-m2 px-5 pt-5">
+          <div class="row">
+            <div class="col">
+              <h1>Cursos de Dança:</h1>
+            </div>
+          </div>
+        </div>
+
+        <div class="container-d1 px-5 pt-5">
+          <div class="row justify-content-center">
+        
+            <!-- Curso 1 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4  d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-bale.png" alt="Curso de Balé" class="img-fluid rounded w-100">
+                <a href="bale.html"><button class="btn saiba" style="background-color: #8f0a32">Saiba Mais</button></a>
+              </div>
+            </div>
+        
+            <!-- Curso 2 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-break.png" alt="Curso de Break Dance" class="img-fluid rounded w-100">
+                <a href="break-dance.html"><button class="btn saiba" style="background-color:#1b6869 ">Saiba Mais</button></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="container-d1 px-5 pt-5">
+          <div class="row justify-content-center">
+        
+            <!-- Curso 3 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4  d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-hip-hop.png" alt="Curso de Hip-Hop" class="img-fluid rounded w-100">
+                <a href="hip-hop.html"><button class="btn saiba" style="background-color: #0e2f8d">Saiba Mais</button></a>
+              </div>
+            </div>
+        
+            <!-- Curso 4 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-tango.png" alt="Curso de Tango" class="img-fluid rounded w-100">
+                <a href="tango.html"><button class="btn saiba" style="background-color: #7d0909">Saiba Mais</button></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container-m2 px-5 pt-5">
+          <div class="row">
+            <div class="col">
+              <h1>Cursos de Música:</h1>
+            </div>
+          </div>
+        </div>
+
+        <div class="container-d1 px-5 pt-5">
+          <div class="row justify-content-center">
+        
+            <!-- Curso 5 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4  d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-bateria.png" alt="Curso de Bateria" class="img-fluid rounded w-100">
+                <a href="bateria.html"><button class="btn saiba" style="background-color:#054905 ">Saiba Mais</button></a>
+              </div>
+            </div>
+        
+            <!-- Curso 6 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-canto.png" alt="Curso de Canto" class="img-fluid rounded w-100">
+                <a href="canto.html"><button class="btn saiba" style="background-color:#382869 ">Saiba Mais</button></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="container-d1 px-5 pt-5">
+          <div class="row justify-content-center">
+        
+            <!-- Curso 7 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4  d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-teclado.png" alt="Curso de Teclado" class="img-fluid rounded w-100">
+                <a href="teclado.html"><button class="btn saiba" style="background-color: #0a2964;">Saiba Mais</button></a>
+              </div>
+            </div>
+        
+            <!-- Curso 8 -->
+            <div class="col-lg-6 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+              <div class="curso-box position-relative">
+                <img src="../imagens/inicio-violao.png" alt="Curso de Violão" class="img-fluid rounded w-100">
+                <a href="violao.html"><button class="btn saiba" style="background-color: #493724">Saiba Mais</button></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container pt-5">
+          <div class="row">
+            <div class="col">
+              <h1 style="text-align: center;">Tabela de Preços</h1>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="row">
+            <div class="col text-center">
+              <img src="../imagens/Tabela-preco.png" alt="Tabela de preço" class="img-fluid">
+            </div>
+          </div>
+        </div>
+
+      </main>
+
+        <footer>
+          <div class="container-fluid conteiner-final">
+            <div class="row">
+              <div class="col-lg-6 col-md-6 col-sm-12 info-esquerda">
+                <img src="../imagens/logo.png" alt="logo">
+                <h1>Arte em Cena</h1>
+              </div>
+              <div class="col-lg-6 col-md-6 col-sm-12 info-direita">
+                <p>Contato: (11) 91234-5678</p>
+                <p>E-mail: Arte_em_cena@gmail.com</p>
+                <p>Endereço: Rua das Cordas, 123 – Bairro Harmonia, São Paulo – SP, 01234-567</p>
+              </div>
+            </div>
+          </div>
+    
+          <div class="container-fluid final">
+            <div class="row">
+              <div class="col">
+                &copy; 2025-Arte em Cena. Todos os Direitos Reservados
+              </div>
+            </div>
+          </div>
+        </footer>
+
+        
+
+    
